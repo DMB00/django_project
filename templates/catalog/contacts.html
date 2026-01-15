@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Каталог</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .contact-header {
+            background-color: #f8f9fa;
+            padding: 60px 0;
+            margin-bottom: 50px;
+        }
+        .contact-card {
+            transition: all 0.3s;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        .map-container {
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 30px;
+        }
+        .form-control:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">Каталог</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/contacts/">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок -->
+    <header class="contact-header text-center">
+        <div class="container">
+            <h1 class="display-4 mb-3">Свяжитесь с нами</h1>
+            <p class="lead text-muted">Мы всегда готовы помочь вам с любыми вопросами</p>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <div class="row g-4 mb-5">
+            <!-- Контактная информация -->
+            <div class="col-lg-4">
+                <div class="card contact-card h-100">
+                    <div class="card-body">
+                        <h4 class="card-title mb-4">Контактная информация</h4>
+
+                        <div class="mb-4">
+                            <h6><strong>Адрес</strong></h6>
+                            <p class="text-muted">г. Москва, ул. Примерная, д. 123<br>Бизнес-центр "Каталог"</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h6><strong>Телефон</strong></h6>
+                            <p class="text-muted">+7 (495) 123-45-67</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h6><strong>Email</strong></h6>
+                            <p class="text-muted">info@catalog.ru</p>
+                        </div>
+
+                        <div>
+                            <h6><strong>Режим работы</strong></h6>
+                            <p class="text-muted">
+                                Пн-Пт: 9:00 - 18:00<br>
+                                Сб: 10:00 - 16:00<br>
+                                Вс: выходной
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма обратной связи -->
+            <div class="col-lg-8">
+                <div class="card contact-card">
+                    <div class="card-body">
+                        <h4 class="card-title mb-4">Форма обратной связи</h4>
+
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Ваше имя *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="phone" class="form-label">Телефон</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Тема сообщения *</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Сообщение *</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacy" required>
+                                        <label class="form-check-label" for="privacy">
+                                            Я согласен(а) с политикой конфиденциальности
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg">Отправить сообщение</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Карта -->
+        <div class="row">
+            <div class="col-12">
+                <h3 class="mb-4">Как нас найти</h3>
+                <div class="map-container">
+                    <!-- Здесь можно добавить реальную карту Яндекс/Google -->
+                    <div style="width: 100%; height: 100%; background-color: #e9ecef; display: flex; align-items: center; justify-content: center; color: #6c757d;">
+                        [Карта будет здесь]<br>
+                        г. Москва, ул. Примерная, д. 123
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Каталог</h5>
+                    <p class="text-muted">© 2024 Все права защищены</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="/" class="btn btn-outline-primary">На главную</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Простая валидация формы
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Сообщение отправлено! Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
